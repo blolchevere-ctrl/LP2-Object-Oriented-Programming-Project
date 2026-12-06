@@ -61,12 +61,6 @@ LP2-Object-Oriented-Programming-Project/
 ├── assets/
 │   ├── banner-binario.jpg
 │   └── escudo-unalm.png
-├── parcial/
-│   ├── 01-jupyter-reportes/
-│   ├── 02-estructuras-datos/
-│   ├── 03-poo-programacion/
-│   ├── 04-bash-scripting/
-│   └── 05-git-github/
 ├── final/
 │   ├── 01-expresiones-regulares/
 │   ├── 02-web-scraping/
