@@ -32,7 +32,9 @@
 
 ## 📋 Estructura y Sílabo del Curso
 
-Este repositorio contiene las soluciones computacionales, ejercicios prácticos, código y proyectos integradores desarrollados durante el curso **Lenguajes de Programación II (EP3035)** de la UNALM, organizado en dos bloques evaluativos principales.
+Este repositorio contiene las soluciones computacionales, ejercicios prácticos, código y proyectos integradores desarrollados durante el curso **Lenguajes de Programación II (EP3035)** de la UNALM.
+
+
 ---
 
 ### 📑  Examen Final (Unidades 6 a 8 + Proyecto Final)
